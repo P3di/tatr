@@ -2,7 +2,7 @@
 #include <stdio.h>
 #include <string.h>
 
-#define TATR_NAME 	 "tatr"
+#define TATR_NAME 	     "tatr"
 #define TATR_DESCRIPTION "Task Tracker"
 #define TATR_VERSION	 "0.1.0"
 
@@ -28,42 +28,42 @@ int cmd_version(Command *self, const char *program, int argc, char **argv);
 Command commands[6] = {
 	{
 		.name 		 = "init",
-		.description 	 = "Initialize new tasks/ directory if not exists",
+		.description = "Initialize new tasks/ directory if not exists",
 		.usage 		 = "[OPTIONS]",
 		.alias 		 = NULL,
 		.run 	 	 = cmd_init
 	},
 	{
 		.name 		 = "list",
-		.description 	 = "List and filter tasks",
+		.description = "List and filter tasks",
 		.usage 		 = "[OPTIONS]",
 		.alias 		 = "ls",
 		.run 	 	 = cmd_list
 	},
 	{
 		.name 		 = "new",
-		.description 	 = "Create a new task",
+		.description = "Create a new task",
 		.usage 		 = "<NAME> [OPTIONS]",
 		.alias 		 = NULL,
 		.run 	 	 = cmd_new
 	},
 	{
 		.name 		 = "summary",
-		.description 	 = "Print the summary of tasks",
+		.description = "Print the summary of tasks",
 		.usage 		 = "[OPTIONS]",
 		.alias 		 = NULL,
 		.run 	 	 = cmd_summary
 	},
 	{
 		.name 		 = "help",
-		.description 	 = "Show usage",
+		.description = "Show usage",
 		.usage 		 = "[OPTIONS]",
 		.alias 		 = NULL,
 		.run 	 	 = cmd_help
 	},
 	{
 		.name 		 = "version",
-		.description 	 = "Show "TATR_NAME" version",
+		.description = "Show "TATR_NAME" version",
 		.usage 		 = "[OPTIONS]",
 		.alias 		 = NULL,
 		.run 	 	 = cmd_version
